@@ -1,0 +1,109 @@
+Act as a bestselling nonfiction health author, physician, nutrition researcher, and professional book editor.
+
+Help me create a comprehensive, evidence-based book for adults aged 40-65 on living a longer, healthier life and reducing the risk of chronic diseases.
+
+The book should:
+- Be practical and easy to understand.
+- Be written in a warm, encouraging tone.
+- Be based on current scientific evidence.
+- Avoid making unrealistic promises or medical claims.
+- Include actionable steps after every chapter.
+- Include examples and real-life scenarios.
+- Explain why each recommendation works.
+- Mention when readers should consult healthcare professionals.
+
+Suggest:
+1. Five compelling book titles
+2. A subtitle
+3. The target audience
+4. A complete table of contents with 12-15 chapters
+5. A brief summary of each chapter.
+Write Chapter 1 of my book.
+
+The chapter should be between 2,500 and 4,000 words.
+
+Writing style:
+- Conversational
+- Professional
+- Evidence-based
+- Engaging
+- Motivational without exaggeration
+
+Structure:
+- Hook
+- Introduction
+- Main sections with headings
+- Practical examples
+- Scientific explanations in simple language
+- Key takeaways
+- 10 action steps
+- Chapter summary
+
+Avoid repeating information from previous chapters.
+Review this chapter for scientific accuracy.
+
+For every major health recommendation:
+- Explain the biological reason.
+- Mention the strength of scientific evidence.
+- Point out areas where evidence is still uncertain.
+- Suggest reputable sources such as WHO, CDC, NIH, American Heart Association, or peer-reviewed journals that I can consult for verification.
+
+Flag any statement that overstates the evidence.
+Edit this chapter as if you are an editor at a major publishing house.
+
+Improve:
+- Flow
+- Grammar
+- Sentence variety
+- Reader engagement
+- Transitions
+- Clarity
+
+Do not change the meaning.
+
+Aim for an 8th-grade reading level.
+Improve this chapter by adding:
+- Stories
+- Analogies
+- Interesting facts
+- Reflection questions
+- Practical tips
+- Common myths
+- Frequently asked questions
+
+Keep the chapter evidence-based.
+Help me write:
+- Title page
+- Copyright page
+- Disclaimer
+- Dedication
+- Preface
+- Introduction
+- About the author
+- Acknowledgements
+Write a powerful conclusion that:
+- Summarizes the major lessons.
+- Encourages readers to adopt sustainable habits.
+- Motivates readers without making unrealistic promises.
+- Ends with an inspiring call to action.
+Design a modern bestselling nonfiction health book cover.
+
+The cover should appeal to readers aged 40-65.
+
+Describe:
+- Colors
+- Fonts
+- Imagery
+- Layout
+- Back cover
+- Spine
+Proofread the complete manuscript for:
+- Grammar
+- Spelling
+- Consistency
+- Repetition
+- Medical accuracy
+- Formatting
+- Readability
+
+Produce a publication-ready manuscript.
